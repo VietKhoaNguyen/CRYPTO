@@ -1,0 +1,14 @@
+Data Encryption Standard (DES) is a symmetric block cipher based on a 16-round Feistel structure.
+Structure:
+    DES divides the 64-bit input block into two 32-bit halves 
+    It applies 16 Feistel rounds, where in each round:
+            Li=Ri−1	​
+            Ri​=Li−1​⊕F(Ri−1​,Ki​)
+    After 16 rounds, the two halves are swapped and a final permutation is applied.
+
+Features:
+    Input block length: 64 bits
+    Output block length: 64 bits
+    Key length: 64 bits (56 bits effective, 8 parity bits)
+    Number of rounds: 16
+    Subkey length: 48 bits (one 48-bit subkey per round)
